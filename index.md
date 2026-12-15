@@ -3,7 +3,7 @@
 
 <a href="https://addcal.io/e/ocwhi7tyjbek/auto" target="_blank">December 19th, 2026, 3 - 10:30p</a> with many scheduled activities.
 
-Please call to RSVP! <a href="call.html" target="_blank">33SHARMAN3</a> aka 337-427-6263 (ext. 25)
+Please call to RSVP! <a href="call.html" target="_blank">33SHARMAN3</a> (337-427-6263) (ext. 25)
 
 Don't forget to [add our contact](33SHARMAN3.vcf)!
 
@@ -19,6 +19,10 @@ Join for whatever part seems fun!
 We will provide mulled wine and cider, maybe a couple other treats. Bring cookies if you wish!
 
 Feel free to bring dinner for yourself if you wanna hang all day (we can provide if you ask ahead)
+
+## Getting here
+<a href="https://www.google.com/maps/place/16229+14th+Avenue+Northeast,+Shoreline,+WA+98155/@47.7468844,-122.314759,601m" target="_blank">16229 14th Ave NE<br>Shoreline, WA 98155</a><br>
+Plenty of street parking, bike parking in the garage, or if you love the 🚄Link🚇 as much as we do, we're happy to pick you up and drop you off at <a href="https://www.google.com/maps/place/Shoreline+South%252F148th/@47.7361,-122.32523,601m" target="_blank">Shoreline South/148th</a>! Just give us a call (<a href="call.html" target="_blank">33SHARMAN3</a>) when you're a stop or two away!
 
 ## General Hang / Old Time Jam (3p - 6p)
 The <s>scoundrels</s> musicians among you may want to have a little jam! Expect folks to be hanging out and chatting who are not playing music.
